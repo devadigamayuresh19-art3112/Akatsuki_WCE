@@ -2,6 +2,10 @@
 
 A neighbourhood repair marketplace for Shivaji Nagar. Search by task or pick one of 15 repairs. The customer and worker share a single booking.
 
+
+https://github.com/user-attachments/assets/2c5a4137-fe27-4237-af44-a387b54e6eb0
+
+
 [Design guide](DESIGN.md) · [Open the screenshot gallery](docs/preview.html) · [Example work receipt](docs/screens/receipt.pdf) · [Release notes and limits](docs/operations.md)
 
 ## Start locally
